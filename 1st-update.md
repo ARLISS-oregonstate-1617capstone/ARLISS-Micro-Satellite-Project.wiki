@@ -1,1 +1,0 @@
-this is the first update of the ARLISS-Micro-Satellite-Project
