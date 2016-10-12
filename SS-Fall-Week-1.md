@@ -1,0 +1,1 @@
+This week we met for the first time as a group and made contact with our client Dr. Squires. We are currently working on the problem statement document as well as getting our github group setup. A problem that we currently face is that our problem is very open ended, and also depends on the work of two other capstone groups at OSU.
