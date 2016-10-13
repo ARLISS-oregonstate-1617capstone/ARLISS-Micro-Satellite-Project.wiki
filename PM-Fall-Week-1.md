@@ -1,1 +1,1 @@
-Test.
+This week, we had our first meeting with every member of the ARLISS group. ARLISS group meetings will be Tuesdays from 6:30 - 7:30 PM from now on. At the meeting, we learned that our can satellite will be a rover which has to maneuver to a specific destination after landing. Until next meeting, we need to think about how this can be done, such as what kind of obstacles the rover needs to be able to go around and what sensors we will use for the robot's "senses". 
