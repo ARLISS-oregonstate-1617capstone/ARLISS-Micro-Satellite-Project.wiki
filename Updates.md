@@ -1,4 +1,6 @@
-[Paul Minner](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Paul-Minner)
+#
+
+*[Paul Minner](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Paul-Minner)
 
 [Steven Silvers](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Steven-Silvers)
 
