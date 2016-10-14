@@ -1,4 +1,4 @@
-##Header
+##Please Check Out Our Individual Weekly Updates
 
 [Paul Minner](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Paul-Minner)
 
