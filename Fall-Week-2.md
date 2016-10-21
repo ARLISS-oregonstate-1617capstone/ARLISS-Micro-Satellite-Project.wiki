@@ -1,0 +1,1 @@
+This week, we met with the whole group and discussed the specifics of the rover. Next meeting, we should know exactly what the rover is going to be. We also got our Problem Statement document finished and turned in. Next week, we plan to meet the whole team to finalize our rover design, update our problem statement document, and write our requirements document.
