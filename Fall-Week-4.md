@@ -1,0 +1,1 @@
+This week we turned in our initial draft of our problem statement and met with the ME and ECE teammates who are also working on the project. We are looking to figure out a definite timeline for completion of the hardware for the project so that we can plan out the software development.
