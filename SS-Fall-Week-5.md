@@ -1,0 +1,1 @@
+This week we met with the ME and ECE teams and determined what approach we wanted to take with the rover design. As a CS team we wrote a rough draft of our requirements document to be turned in Friday. Our plan for next week is to revise the requirements document, as well as meet with the ME and ECE teams again.
