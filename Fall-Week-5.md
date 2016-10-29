@@ -5,4 +5,4 @@
 
 [Paul Minner](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/PM-Fall-Week-5)
 
-[Zachary DeVita](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/PM-Fall-Week-5)
+[Zachary DeVita](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/DeVita-Week-5)
