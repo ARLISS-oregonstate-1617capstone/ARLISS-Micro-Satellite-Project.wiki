@@ -3,3 +3,5 @@
 [Fall Week 4](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Fall-Week-4)
 
 [Fall Week 5](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Fall-Week-5)
+
+[Fall Week 6](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Fall-Week-6)
