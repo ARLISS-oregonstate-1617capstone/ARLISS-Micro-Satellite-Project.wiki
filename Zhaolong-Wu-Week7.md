@@ -1,0 +1,2 @@
+This week, we mainly worked on breakdown this project into many(12) pieces, and each of the team member has picked 3 pieces to evaluate the possible implementation methods, pros and cons. To build up the tech reviews document. 
+Next week, we are going to start the first part of the implementation, the design document. It should be fun  
