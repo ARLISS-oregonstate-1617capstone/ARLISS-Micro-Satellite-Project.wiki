@@ -3,3 +3,5 @@
 [Zhaolong Wu](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Zhaolong-Wu-Week7)
 
 [Steven Silvers](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/SS-Fall-Week-7)
+
+[Zachary DeVita](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Week 7)
