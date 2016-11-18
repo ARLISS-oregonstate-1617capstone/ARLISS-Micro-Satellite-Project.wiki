@@ -1,0 +1,1 @@
+This week we worked on planning out the Design document and also submitted our Tech Review. The plan for the following week is to work on writing the Design document as well as begin planning the progress report and poster. The biggest problem I see at the moment is Thanksgiving break cutting into work time.
