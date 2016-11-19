@@ -1,2 +1,3 @@
 During this week, we, three teams finally gathered together and discussed the detailed design, the ME team has the basic dimensions specs done for the ECE team, so that they have an idea of what components to use in order to fit into the CanSat, we settled we are going to have a 9V 1200~1500 mA battery for the main power supply, two servos, two motors(brushless or brush), GPS modules for the CanSat. I'm still doing researches on whether we are going to have a camera/SONAR/RADAR for the obstacle detection, as well as if a accelerometer or a compass is needed to enable the autonomous feature.
+
 Next week, we will mainly focus on the design document and the end of term presentation. 
