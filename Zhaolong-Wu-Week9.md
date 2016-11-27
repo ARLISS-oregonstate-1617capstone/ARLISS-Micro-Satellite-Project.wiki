@@ -1,0 +1,3 @@
+This week, I mainly worked on the final design document, I went to the meeting on Tuesday and it was great to hear that the ME team have finalized the basic design motor, motor selection, the ECE team are ready to purchase some sensors. We decided that we will use the Raspberry Pi zero and make the microprocessor. Mean while, we still need to figure out how to make the tread.
+
+Next week will be the last week of this quarter, we will wrap everything up and getting ready for the next phase of this fun project!
