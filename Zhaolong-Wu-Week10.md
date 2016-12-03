@@ -1,0 +1,3 @@
+It's the final week of this term, we had not to much in beside finishing up the design document and making the progress report and final presentation. We had a team meeting on Tuesday, mainly discussed some protocols we are going to use on the rover, as well as some test cases. Today the Mechanical Team got an email from the ARLISS competition committee, they sent us a detailed CanSat competition specs, we will start working on the actual implementation through the break, and hopefully will have a version 1.0 done by the midterm winter term.
+
+ 
