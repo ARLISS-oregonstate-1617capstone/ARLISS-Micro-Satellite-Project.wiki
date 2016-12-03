@@ -1,0 +1,1 @@
+[Paul Minner](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/PM-Fall-Week-10)
