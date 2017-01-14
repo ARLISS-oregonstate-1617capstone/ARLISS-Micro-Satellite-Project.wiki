@@ -1,0 +1,3 @@
+The winter term kicks off this week, we had one class meeting and instructor McGrath officially announced that we are in the implementation phase of the capstone project, we setup the mentor meeting time on every Tuesday 11:30pm to fit every team member's schedule. We are still waiting on the new weekly team meeting time with the ECE and ME team, and we are going to talk with the client to let her come to the first team meeting to give us a general direction.
+
+During the winter break I spent handful amount of time on researching the autonomous driving vehicle especially on GPS works in it, hopefully we can get our first prototype done soon.   
