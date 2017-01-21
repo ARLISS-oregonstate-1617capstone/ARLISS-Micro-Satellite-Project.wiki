@@ -1,0 +1,1 @@
+This week, we haven't accomplished much. Mostly, we have started planning what parts need to be completed for the alpha build due at the middle of the term. The entire ARLISS team is working on setting up a time for group meetings. Currently, Wednesdays at 6pm - 7pm is thought to be the time. 
