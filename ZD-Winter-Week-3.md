@@ -6,6 +6,5 @@ This week our team has decided on a microcontroller which means we know our proc
 
 Here's some other configurations of filters that might be considered as well. Neither of these use the Canny filter; one is blurred, and the other is not blurred.
 
-![Original Image](https://s24.postimg.org/lqc36lpkl/test_BMP2.jpg)
-![Blurred Image](https://s27.postimg.org/4gusta503/is_Blurred.jpg)
+![Original Image](https://s24.postimg.org/lqc36lpkl/test_BMP2.jpg) ![Blurred Image](https://s27.postimg.org/4gusta503/is_Blurred.jpg)
 ![Not Blurred Image](https://s27.postimg.org/aqbrrk33n/not_Blurred.jpg)
