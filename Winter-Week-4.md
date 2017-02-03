@@ -1,1 +1,1 @@
-[Zhaolong Wu]
+[Zhaolong Wu](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/ZW-winter-week4)
