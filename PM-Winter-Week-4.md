@@ -1,0 +1,1 @@
+This week, we've continued to work on the alpha release of our project. This consists of creating the modules for each section of the journey, and simulating the input from the sensors to make sure they work correctly. We also got our OneNote page set up. We still need to revise our documents to reflect recent changes in our plans, and we need to write our progress report.
