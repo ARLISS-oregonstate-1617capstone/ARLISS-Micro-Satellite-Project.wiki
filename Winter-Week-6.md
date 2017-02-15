@@ -1,1 +1,1 @@
-(Steven Silvers)[https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/SS-Week-6]
+[Steven Silvers](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/SS-Week-6)
