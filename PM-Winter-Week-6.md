@@ -1,0 +1,1 @@
+This week, I finished up the find and touch the finish pole module, so all programming I need to complete for the alpha release is done. I also worked on writing the progress report and presentation. Everything is going smoothly, and we should be able to finish our alpha release by the due date.
