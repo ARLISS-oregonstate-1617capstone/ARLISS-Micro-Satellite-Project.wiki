@@ -27,3 +27,5 @@
 [Winter Week 6](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Winter-Week-6)
 
 [Winter Week 7](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Winter-Week-7)
+
+[Winter Week 8](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Winter-Week-8)
