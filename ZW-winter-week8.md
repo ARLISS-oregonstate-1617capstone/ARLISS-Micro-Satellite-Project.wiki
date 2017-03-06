@@ -1,0 +1,2 @@
+This week we had a class meeting to do practice expo pitch and tone. Other than that, I worked on how to update the new shortest route if an obstacle is found and we have to avoid, as well as an servo arm function if the rover falls sideways. 
+I'm still fussy on how the mechanical team is going to release the parachute, I mean what kinda of protocol and is there high level programming involved? Also I'm a bit fussy on the ECE teams controller setup, if they are making the pcb how we are going to call the motor and gps to enable those functions?
