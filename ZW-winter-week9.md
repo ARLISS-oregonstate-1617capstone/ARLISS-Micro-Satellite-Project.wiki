@@ -1,0 +1,1 @@
+This week, I did making a little program that using opencv library to identify the center of a shape, it is still buggy and I'm still trying to make it work, once it works I will upload the file to the github.
