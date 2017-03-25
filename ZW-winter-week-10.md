@@ -1,0 +1,1 @@
+This week we finally heard from the ECE team, and they said they will have the PCB ready on Thursday of finals week, which makes our hope of having a moving rover complete impossible, we will hopefully have it next term so we can make the rover move!!!
