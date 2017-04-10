@@ -1,0 +1,1 @@
+This is the first week of spring term, we had set up our TA meeting time and group meeting time, we are excited to finish up our project. 
