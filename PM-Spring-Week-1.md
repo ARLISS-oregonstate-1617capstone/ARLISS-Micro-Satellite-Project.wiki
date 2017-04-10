@@ -1,0 +1,1 @@
+This week, we set up the meeting with the TA, as well as the rest of the group. The group meetings will now be held Wednesdays at 11:00 AM. Some progress was made over spring break on the project. I worked on speeding up the obstacle avoidance system. 
