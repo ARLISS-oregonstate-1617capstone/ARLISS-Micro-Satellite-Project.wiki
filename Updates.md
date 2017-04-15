@@ -35,3 +35,5 @@
 [Winter Week 10](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Winter-Week-10)
 
 [Spring Week 1](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Spring-Week-1)
+
+[Spring Week 2](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Spring-Week-2)
