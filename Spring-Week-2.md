@@ -1,1 +1,2 @@
 [Zhaolong](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/ZW-Spring-Week-2)
+[Steven Silvers](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Steven-Spring-week-2)
