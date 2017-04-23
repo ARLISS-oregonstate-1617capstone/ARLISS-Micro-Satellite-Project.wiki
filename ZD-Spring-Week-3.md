@@ -1,0 +1,5 @@
+The rover is still not fixed. The electrical team has still not been able to test all of their code. We still do not have a rover to implement and test our code on.
+
+I have improved my algorithm for detecting a traffic cone. I have made it so that when there are multiple results found, instead of throwing out the frame, I now check both results for orange and only discard the results if neither are orange. I also tested several additional methods of verifying results. I tried to also implement a check for the white band, but it seemed that it was severely cutting down the rate that any results were returned, so far more false negatives. I am considering a method were I use image filters and convex hulls to verify the data, but this method would use considerable more resources to run. 
+
+I made a little improvement on the obstacle detection algorithm. I added a morphological opening to the series of filters which has helped to remove additional noise from the image.
