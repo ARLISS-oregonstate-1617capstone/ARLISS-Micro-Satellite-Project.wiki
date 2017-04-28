@@ -1,0 +1,1 @@
+This week we are trying to finalizing our code, and still waiting on the ece team to give us a functional rover. 
