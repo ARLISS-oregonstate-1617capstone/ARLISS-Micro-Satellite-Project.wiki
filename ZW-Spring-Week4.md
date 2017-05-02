@@ -1,0 +1,2 @@
+This week we finalized our code and poster, we got the poster approved by both the client and instructors, and the poster is sent to the library to be printed for the expo! 
+For the code part, mostly working but still no testing due to the ECE team's in-completion. The deadline delayed several times now and this will making us has a chance to not finish the whole project by the expo, I mean the actual rover, all the other code is done. The ece team still haven't written the servo function though!
