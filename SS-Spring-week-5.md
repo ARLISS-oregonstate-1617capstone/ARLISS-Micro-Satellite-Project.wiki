@@ -1,0 +1,1 @@
+Still waiting on hardware to be finished by the ECE and ME teams, hopefully we can begin testing week 6 but at this point there doesn't seem to be enough time to implement and test the full system on hardware before EXPO. We have the code freeze and midterm report coming up, both of which shouldn't be problems.
