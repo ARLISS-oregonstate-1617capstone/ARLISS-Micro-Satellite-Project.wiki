@@ -1,0 +1,1 @@
+This week we had a meeting with the ME and ECE team, I'm aware that they still have not finished the rover, so we can't perform any testing yet. Within 10 days till the expo, we are just trying to get our parts work and do our best on the expo  
