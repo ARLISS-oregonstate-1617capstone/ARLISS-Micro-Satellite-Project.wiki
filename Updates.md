@@ -43,3 +43,5 @@
 [Spring Week 4](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Spring-Week-4)
 
 [Spring Week 5](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Spring-Week-5)
+
+[Spring Week 6](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Spring-week6)
