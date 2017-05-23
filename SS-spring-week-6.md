@@ -1,0 +1,1 @@
+We are having trouble getting in touch with the ECE team to see how the rover is coming. It looks like we should be getting the rover on the Wednesday before Expo, however we won't have enough time to integrate and test our software in time to demo it at Expo. I believe the plan is to have the ECE team write a small demo routine so that the rover will move around a bit at expo.
