@@ -47,3 +47,5 @@
 [Spring Week 6](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Spring-week6)
 
 [Spring Week 7](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Spring-week-7)
+
+[Post EXPO](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Post-Expo)
