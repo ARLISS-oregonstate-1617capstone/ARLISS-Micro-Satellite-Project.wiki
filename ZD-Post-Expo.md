@@ -1,4 +1,4 @@
-*** ### *** If you were to redo the project from Fall term, what would you tell yourself?**
+### * If you were to redo the project from Fall term, what would you tell yourself?
 Zack... quit writing scripts for your speeches. It will make your presentation preparation take exponentially longer and it will sound exactly like you are reading from a script. Zack... more importantly, make those mechies get to work, and don't let them spend six weeks discussing the design. Also, try to get your hands on some kind of remote control car so that you can get some of the navigation and obstacle detection algorithms tested. 
 
 ### *** What's the biggest skill you've learned?**
