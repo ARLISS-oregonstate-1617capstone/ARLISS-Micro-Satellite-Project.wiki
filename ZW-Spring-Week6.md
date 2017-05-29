@@ -1,0 +1,1 @@
+One week from EXPO, our software is finished and ready to be tested, ECE AND ME team still haven't managed to put the rover together, at this point we are just going to show off our program on a laptop during the EXPO
