@@ -4,6 +4,6 @@
 
 [Steven Silvers](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/SS-Fall-Week-7)
 
-[Zachary DeVita](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/ZD-Fall-Week-7)
+[Zachary DeVita](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/Week 7)
 
 [Zachary DeVita](https://github.com/ARLISS-oregonstate-1617capstone/ARLISS-Micro-Satellite-Project/wiki/wiki/Week 7)
